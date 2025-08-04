@@ -1,0 +1,8 @@
+{
+    "camera_source": 0,
+    "resolution": "1920x1080",
+    "recognition_tolerance": 0.55,
+    "frame_skip": 2,
+    "gpu_enabled": false,
+    "debug_mode": false
+}

@@ -1,0 +1,243 @@
+/* Modern UI Stylesheet for Smart Attendance System */
+
+/* Global Application Styling */
+QApplication {
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    font-size: 10pt;
+}
+
+/* Main Dialog Styling */
+QDialog {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #f8f9fa, stop: 1 #e9ecef);
+    border-radius: 15px;
+}
+
+/* Header Styling */
+QWidget#headerWidget {
+    background: qlineargradient(x1: 0, y1: 0, x2: 1, y2: 0,
+                                stop: 0 #2c3e50, stop: 1 #34495e);
+    border-radius: 15px 15px 0px 0px;
+    border: none;
+}
+
+/* Group Box Styling */
+QGroupBox {
+    font-weight: bold;
+    border: 2px solid #dee2e6;
+    border-radius: 12px;
+    margin-top: 1ex;
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 rgba(255, 255, 255, 0.95), 
+                                stop: 1 rgba(248, 249, 250, 0.9));
+    padding-top: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 20px;
+    padding: 0 10px 0 10px;
+    color: #495057;
+    font-size: 12px;
+    font-weight: bold;
+    background-color: transparent;
+}
+
+/* Button Styling */
+QPushButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #007bff, stop: 1 #0056b3);
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    padding: 12px 20px;
+    font-size: 11px;
+    min-height: 20px;
+    transition: all 0.3s ease;
+}
+
+QPushButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #0056b3, stop: 1 #004085);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 123, 255, 0.3);
+}
+
+QPushButton:pressed {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #004085, stop: 1 #002752);
+    transform: translateY(0px);
+}
+
+QPushButton:disabled {
+    background: #6c757d;
+    color: #adb5bd;
+}
+
+/* Check In Button */
+QPushButton#ClockInButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #28a745, stop: 1 #1e7e34);
+}
+
+QPushButton#ClockInButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #34ce57, stop: 1 #28a745);
+}
+
+QPushButton#ClockInButton:checked {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #155724, stop: 1 #0f3d1a);
+}
+
+/* Check Out Button */
+QPushButton#ClockOutButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #dc3545, stop: 1 #bd2130);
+}
+
+QPushButton#ClockOutButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #e4606d, stop: 1 #dc3545);
+}
+
+QPushButton#ClockOutButton:checked {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #721c24, stop: 1 #5a1a1f);
+}
+
+/* Settings Button */
+QPushButton#settingsButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #6c757d, stop: 1 #495057);
+}
+
+QPushButton#settingsButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #868e96, stop: 1 #6c757d);
+}
+
+/* Pause Button */
+QPushButton#pauseButton {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #ffc107, stop: 1 #e0a800);
+    color: #212529;
+}
+
+QPushButton#pauseButton:hover {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #ffcd39, stop: 1 #ffc107);
+}
+
+/* Label Styling */
+QLabel {
+    color: #495057;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: transparent;
+}
+
+/* Video Label */
+QLabel#imgLabel {
+    border: 3px solid #6c757d;
+    border-radius: 12px;
+    background-color: #000000;
+    padding: 5px;
+}
+
+/* Status Labels */
+QLabel[styleSheet*="color: #28a745"] {
+    font-weight: bold;
+}
+
+QLabel[styleSheet*="color: #dc3545"] {
+    font-weight: bold;
+}
+
+QLabel[styleSheet*="color: #007bff"] {
+    font-weight: bold;
+}
+
+/* Header Labels */
+QLabel#titleLabel, QLabel#headerTitle {
+    color: white;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+QLabel#subtitleLabel, QLabel#headerSubtitle {
+    color: #ecf0f1;
+    font-style: italic;
+}
+
+/* Animation Classes (for future JavaScript integration) */
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+.slide-up {
+    animation: slideUp 0.3s ease-out;
+}
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    QGroupBox {
+        margin: 5px;
+        padding: 10px;
+    }
+    
+    QPushButton {
+        padding: 8px 16px;
+        font-size: 10px;
+    }
+}
+
+/* Dark Theme Variant */
+QDialog[theme="dark"] {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 #2c3e50, stop: 1 #34495e);
+    color: #ecf0f1;
+}
+
+QDialog[theme="dark"] QGroupBox {
+    background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1,
+                                stop: 0 rgba(52, 73, 94, 0.9), 
+                                stop: 1 rgba(44, 62, 80, 0.8));
+    border-color: #5a6c7d;
+}
+
+QDialog[theme="dark"] QLabel {
+    color: #ecf0f1;
+}
+
+/* Accessibility Features */
+QPushButton:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+QGroupBox:focus {
+    border-color: #007bff;
+}
+
+/* High Contrast Mode */
+QDialog[contrast="high"] {
+    background: #ffffff;
+    color: #000000;
+}
+
+QDialog[contrast="high"] QPushButton {
+    background: #000000;
+    color: #ffffff;
+    border: 2px solid #000000;
+}
+
+QDialog[contrast="high"] QGroupBox {
+    border: 3px solid #000000;
+    background: #ffffff;
+}
